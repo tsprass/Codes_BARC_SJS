@@ -1,0 +1,30 @@
+\begin{table}[h!]
+\renewcommand{\arraystretch}{1.1}
+\centering
+\caption{Simulation results for parameter $\nu$ considering the map $T_k(x)=(kx)(\mathrm{mod}\,1)$ with $k \in \{3,5,7\}$, $\nu = 40$, and $n \in \{100, 500, 1000\}$ over 1,000 replications.}\label{t1}\vspace{0.4\baselineskip}
+\begin{tabular}{c|ccc|ccc|ccc}
+\hline
+ & \multicolumn{3}{c|}{$n = 100$} & \multicolumn{3}{c|}{$n = 500$} & \multicolumn{3}{c}{$n = 1{,}000$} \\
+\cline{2-10}
+$u_0$ & $\bar{\nu}$ & $sd_{\nu}$ & MAPE & $\bar{\nu}$ & $sd_{\nu}$ & MAPE & $\bar{\nu}$ & $sd_{\nu}$ & MAPE \\
+\hline
+\multicolumn{10}{c}{$k = 3$} \\
+\hline
+$0.2 + \frac{\pi}{100}$ & 40.78 & 5.4388 & 10.75 & 40.18 & 2.3437 & 4.73 & 40.14 & 1.6885 & 3.42 \\
+$0.5 + \frac{\pi}{100}$ & 40.92 & 5.6838 & 11.19 & 40.23 & 2.3867 & 4.78 & 40.15 & 1.7157 & 3.46 \\
+$0.8 + \frac{\pi}{100}$ & 40.76 & 5.5986 & 11.00 & 40.30 & 2.4250 & 4.90 & 40.19 & 1.6813 & 3.40 \\
+\hline
+\multicolumn{10}{c}{$k = 5$} \\
+\hline
+$0.2 + \frac{\pi}{100}$ & 40.78 & 5.5718 & 10.89 & 40.47 & 2.3862 & 4.83 & 40.37 & 1.6937 & 3.51 \\
+$0.5 + \frac{\pi}{100}$ & 40.72 & 5.6021 & 10.94 & 40.18 & 2.3819 & 4.77 & 40.24 & 1.7350 & 3.52 \\
+$0.8 + \frac{\pi}{100}$ & 40.94 & 5.4653 & 10.86 & 40.18 & 2.3451 & 4.64 & 40.17 & 1.6912 & 3.35 \\
+\hline
+\multicolumn{10}{c}{$k = 7$} \\
+\hline
+$0.2 + \frac{\pi}{100}$ & 40.99 & 5.6991 & 11.31 & 40.24 & 2.3998 & 4.78 & 40.16 & 1.7052 & 3.46 \\
+$0.5 + \frac{\pi}{100}$ & 40.64 & 5.5486 & 11.06 & 40.23 & 2.3665 & 4.77 & 40.21 & 1.7173 & 3.44 \\
+$0.8 + \frac{\pi}{100}$ & 40.82 & 5.4884 & 10.95 & 40.20 & 2.3940 & 4.78 & 40.15 & 1.7040 & 3.39 \\
+\hline
+\end{tabular}
+\end{table}
