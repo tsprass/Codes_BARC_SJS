@@ -41,7 +41,12 @@ start0  <- list(
   nu    = 20
 )
 
-n_cores <- min(7L, max(1L, parallel::detectCores() - 1L))
+n_cores <- 7L # Number of CPU cores for parallel execution (or max(1L, parallel::detectCores() - 1L))
+# Optional CLI override: Rscript "04 - application_estimation.R" [n_cores]
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) >= 1L && nzchar(args[1L])) {
+  n_cores <- max(1L, min(as.integer(args[1L]), parallel::detectCores()))
+}
 message(sprintf(
   "Running 900-point u0 grid on %d core(s) with BTSR %s (R forecast fallback: %s)...",
   n_cores, as.character(utils::packageVersion("BTSR")),

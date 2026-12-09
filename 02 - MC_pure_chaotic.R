@@ -35,7 +35,12 @@ prec_start   <- c(5, 50, 100)
 seed_default <- 357891L
 maxit        <- 5000L
 
-n_cores <- min(6L, max(1L, parallel::detectCores() - 1L))
+n_cores <- 7L # Number of CPU cores for parallel execution (or max(1L, parallel::detectCores() - 1L))
+# Optional CLI override: Rscript "02 - MC_pure_chaotic.R" [n_cores]
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) >= 1L && nzchar(args[1L])) {
+  n_cores <- max(1L, min(as.integer(args[1L]), parallel::detectCores()))
+}
 cl <- parallel::makeCluster(n_cores)
 doParallel::registerDoParallel(cl)
 
